@@ -58,7 +58,7 @@ self.addEventListener('fetch', event => {
 
   if (APP_SHELL.includes(url.pathname) || req.mode === 'navigate') {
     event.respondWith(
-      caches.match(req).then(cached => cached || fetch(req).catch(() => caches.match('/index.html')))
+      caches.match(req).then(cached => cached || fetch(req).catch(() => caches.match('/FirstCache_LSC/index.html')))
     );
     return;
   }
