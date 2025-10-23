@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <!-- Our dynamic calendar CSS (will be fetched from /assets/) -->
+  <link rel="stylesheet" href="/assets/calendar.css">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#4A90E2">
+</head>
+<body>
+  <h1>Calendario</h1>
+  <nav>
+    <a href="/index.html">Inicio</a> |
+    <a href="/pages/calendar.html">Calendario</a> |
+    <a href="/pages/formulario.html">Formulario</a>
+  </nav>
+
+  <div id="calendar"></div>
+
+  <!-- FullCalendar + our calendar script (these are in /assets/ and will be dynamically cached on first fetch) -->
+  <script src="/assets/calendar.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>

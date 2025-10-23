@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <!-- Select2 CSS (served from /assets/) -->
+  <link rel="stylesheet" href="/assets/select2.css">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#4A90E2">
+</head>
+<body>
+  <h1>Formulario</h1>
+  <nav>
+    <a href="/index.html">Inicio</a> |
+    <a href="/pages/calendar.html">Calendario</a> |
+    <a href="/pages/formulario.html">Formulario</a>
+  </nav>
+
+  <form id="mi-form">
+    <label for="nombre">Nombre:</label>
+    <input id="nombre" name="nombre" type="text">
+
+    <label for="pais">País:</label>
+    <select id="pais" name="pais" style="width:200px">
+      <option value="mx">México</option>
+      <option value="es">España</option>
+      <option value="ar">Argentina</option>
+    </select>
+
+    <label for="color">Color favorito:</label>
+    <input id="color" name="color" type="text">
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- Select2 script (from /assets/) -->
+  <script src="/assets/select2.js"></script>
+  <script>
+    // Initialize select2 when its script is loaded
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.jQuery && jQuery.fn && jQuery.fn.select2) {
+        jQuery('#pais').select2();
+      }
+    });
+  </script>
+  <script src="/main.js"></script>
+</body>
+</html>
